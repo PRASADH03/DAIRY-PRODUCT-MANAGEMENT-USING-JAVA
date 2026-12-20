@@ -66,6 +66,13 @@ DAIRY-PRODUCT-MANAGEMENT-USING-JAVA/
 ├── Main.java
 └── README.md
 ```
+## Screenshots
+
+### Biller Module
+![Biller Module](screenshots/Biller.png)
+
+### Consumer Module
+![Consumer Module](screenshots/consumer.png)
 
 ## Learning Outcomes
 
